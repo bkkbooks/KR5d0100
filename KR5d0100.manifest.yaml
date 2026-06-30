@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5d0100/v1
+canonical_location: https://kanripo.org/bkk/KR5d0100/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 修鍊須知
+  identifiers:
+    alt_id:
+    - DZ1077
+  date: '2015-08-29 02:05:05.931504'
+  source:
+    repository: kanripo
+    path: KR5d0100
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0100_000.yaml, hash: 'sha256:15919dd24822aa6c00cb41213fcd28dcd4a3934b74a6c3f04473b660ce6a17c4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5d0100_000.markers.yaml, hash: 'sha256:1f0d12b6362a5ceebeec20942b186d613e55371d5f8d23a5f873273d0024a4a5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5d0100_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6268
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:e3506c403c3f78591cdeea0482f220f40efcdef3dd8d87d0b48ac9465b0acbc8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
